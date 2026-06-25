@@ -1,0 +1,5 @@
+[
+  {"origin": "China", "dest": "Germany", "product": "Electronics", "duty": 15},
+  {"origin": "USA", "dest": "India", "product": "Clothing", "duty": 10},
+  {"origin": "India", "dest": "UK", "product": "Furniture", "duty": 12}
+] 

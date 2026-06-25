@@ -1,0 +1,79 @@
+[
+  {
+    "origin": "Bangladesh",
+    "dest": "India",
+    "product": "Fossil Digital Watch",
+    "couriers": [
+      { "name": "DHL", "cost": 1000, "delivery": "3 days" },
+      { "name": "FedEx", "cost": 1100, "delivery": "4 days" },
+      { "name": "BlueDart", "cost": 950, "delivery": "5 days" },
+      { "name": "Aramex", "cost": 1050, "delivery": "3 days" }
+    ]
+  },
+  {
+    "origin": "China",
+    "dest": "Germany",
+    "product": "Hasbro Puzzle",
+    "couriers": [
+      { "name": "DHL Express", "cost": 1200, "delivery": "5 days" },
+      { "name": "TNT", "cost": 1300, "delivery": "6 days" },
+      { "name": "DPD", "cost": 1100, "delivery": "7 days" },
+      { "name": "GLS", "cost": 1250, "delivery": "5 days" }
+    ]
+  },
+  {
+    "origin": "USA",
+    "dest": "India",
+    "product": "Apple iPhone",
+    "couriers": [
+      { "name": "UPS", "cost": 2000, "delivery": "6 days" },
+      { "name": "DHL", "cost": 2100, "delivery": "5 days" },
+      { "name": "FedEx", "cost": 2200, "delivery": "7 days" },
+      { "name": "Aramex", "cost": 2050, "delivery": "6 days" }
+    ]
+  },
+  {
+    "origin": "United Kingdom",
+    "dest": "Belgium",
+    "product": "Fossil Digital Watch",
+    "couriers": [
+      { "name": "Royal Mail", "cost": 800, "delivery": "2 days" },
+      { "name": "DPD", "cost": 750, "delivery": "2 days" },
+      { "name": "TNT", "cost": 900, "delivery": "3 days" },
+      { "name": "Hermes", "cost": 850, "delivery": "3 days" }
+    ]
+  },
+  {
+    "origin": "India",
+    "dest": "UK",
+    "product": "Raymond Shirt",
+    "couriers": [
+      { "name": "DHL", "cost": 950, "delivery": "4 days" },
+      { "name": "FedEx", "cost": 1000, "delivery": "5 days" },
+      { "name": "BlueDart", "cost": 900, "delivery": "6 days" },
+      { "name": "Aramex", "cost": 780, "delivery": "4 days" }
+    ]
+  },
+  {
+    "origin": "Brazil",
+    "dest": "Canada",
+    "product": "Pfizer Vaccine",
+    "couriers": [
+      { "name": "Correios", "cost": 1050, "delivery": "5 days" },
+      { "name": "Purolator", "cost": 1200, "delivery": "6 days" },
+      { "name": "FedEx", "cost": 1150, "delivery": "4 days" },
+      { "name": "DHL", "cost": 1300, "delivery": "5 days" }
+    ]
+  },
+  {
+    "origin": "Colombia",
+    "dest": "Indonesia",
+    "product": "Bosch Air Conditioner",
+    "couriers": [
+      { "name": "Servientrega", "cost": 950, "delivery": "7 days" },
+      { "name": "JNE Express", "cost": 1100, "delivery": "8 days" },
+      { "name": "FedEx", "cost": 1200, "delivery": "6 days" },
+      { "name": "DHL", "cost": 1250, "delivery": "7 days" }
+    ]
+  }
+] 
